@@ -1,0 +1,50 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0px 5px 100px -5px rgba(34, 60, 80, 0.6);
+    background-color:transparent;
+    padding:0 20px;
+}
+.logo h1{
+    font-weight:900;
+}
+.nav ul{
+    list-style:none;
+    padding:0;
+    display:flex;
+    gap:30px;
+}
+.nav ul li{
+    cursor: pointer;
+}
+.menuButton button{
+    width:120px;
+    border-radius:20px;
+    border:none;
+    cursor:pointer;
+    height:45px;
+    z-index:1;
+    position: relative;
+    transition:0.8s ease;
+    background-color:white;
+}
+.menuButton button::before{
+    content:'';
+    width:0;
+    height:45px;
+    position: absolute;
+    top:0;
+    left:0;
+    display: block;
+    z-index:-1;
+    transition:0.5s ease;
+    border-radius:20px;
+    background-image: linear-gradient(to right, #0fd850 0%, #f9f047 100%);
+}
+.menuButton button:hover{
+    color:white;
+}
+.menuButton button:hover::before{
+    width:120px;
+}
